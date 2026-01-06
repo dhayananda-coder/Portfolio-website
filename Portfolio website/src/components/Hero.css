@@ -1,0 +1,10 @@
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg,#6d83f2,#7b5fcf);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
